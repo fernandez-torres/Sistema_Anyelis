@@ -1,0 +1,1 @@
+Los prompts vigentes para los assets locales de `src/assets/images/` se mantienen en [`docs/prompts-imagenes.md`](../../docs/prompts-imagenes.md). La carta importa los archivos locales directamente mediante `src/services/menuImages.ts`.
